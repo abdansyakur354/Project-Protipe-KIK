@@ -1,0 +1,97 @@
+setiap barang nantinya memiliki atribut berikut?
+1. Foto barang.
+2. Nama barang.
+3. Kategori barang.
+4. Harga barang.
+5. Ketersediaan barang (Tersedia / Habis).
+
+Ini hanya simulasi, ketika browser di refres maka balik ke awal.
+====================================================================
+Diskusi pertama: Sistem Login
+1. Untuk pilihan kelas, bagaimana daftar kelas di sekolahmu?
+Contohnya:
+- X RPL 1,
+- X RPL 2
+- XI RPL 1,
+- XI RPL 2
+- XII RPL 1,
+- XII RPL 2
+- dan jurusan lain
+Maaf saya menggunakan format kelas lain. Dari sebelumnnya Pilih kelas menjadi Masukan Kelas(menggunakan Huruf Kapital). Jadi pembeli hanya dapat memasukan kelas yang sudah tertera/terdaftar.
+
+2. Untuk login Admin/Penjual, kamu menginginkan sistem seperti apa?
+- A. Username dan password.
+
+3. Apakah pembeli perlu membuat akun?
+- A. Tidak perlu akun. Pengunjung cukup memasukkan Nama Lengkap dan Masukan Kelas setiap kali masuk. Dan browser menyimpan input tersebut untuk di tampilkan di Tahap Kedua
+
+===========================================================
+Kali ini kita akan membuat sebuah website Kantin sekolah. dengan tipe website statis atau cuman dapat menampilkan saja.
+
+Ok sebelum lebih lanjut atau asal menebak, saya ingin mengadakan diskusi terlebih dahulu dengan beberapa tahap sebagai berikut:
+
+1. Tahap Awal/Login
+    Saya ingin siapa pun awal masuk melewati login terlebih dahulu. kurang lebih seperti ini:
+
+    Masukan Nama Lengkap
+    ...................(form)
+    Pilih Kelas
+    ...................(form)
+
+    Admin? Login disini
+
+2. Tahap Kedua
+    Saya ingin setelah login, masuk ketampilan barang/katalog.
+
+    Untuk Pembeli, barang ditampilkan - pembeli milih barang - langsung Checkout.
+
+    Untuk Penjual/Admin, penjual juga dapat melihat barang yang dijualnya. Di navbar ada tombol atau apapun itu yang mengarah ke Dashboard penjualan.
+
+3. Tahap Ketiga
+    Halaman khusus admin/penjual.
+    Saya ingin pada halaman ini Penjual bisa melakukan simulasi CRUD untuk barang yang di jual.
+
+
+Jika ada yang perlu di diskusikan tanyakan saja, tapi per tahapan!
+
+===========================================================
+
+
+1. Desain website yang diinginkan?
+Minimalis dan elegan. menyesuaikan lingkungan sekolah SMK
+
+2. Bagaimana sistem pemesanannya?
+Checkout tanpa pembayaran online
+
+3. Apakah membutuhkan halaman admin/penjual?
+Ya, admin untuk mengelola produk
+
+4. Teknologi yang ingin digunakan?
+Framework Bootstrap v6.0
+
+
+
+
+Penjelasan:
+Website ini untuk simulasi penjualan barang/jajanan yang ada di kantin sekolah.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
